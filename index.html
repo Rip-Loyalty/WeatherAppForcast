@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WeatherNova</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" type="image/png" href="ChatGPT Image Nov 6, 2025, 11_58_31 PM.png">
+</head>
+<body class="default">
+  <div class="wrapper">
+    <header>
+      <h1>WeatherNova</h1>
+      <p>Weather forecast for any Nigerian state 🌍</p>
+    </header>
+
+    <div class="controls">
+      <div class="search-box">
+        <input type="text" id="cityInput" placeholder="Search Nigerian state..." autocomplete="off" />
+        <button id="searchBtn">Search</button>
+        <ul id="suggestions" class="suggestions hidden"></ul>
+      </div>
+      <div class="toggle-container">
+        <label class="switch">
+          <input type="checkbox" id="modeToggle" />
+          <span class="slider"></span>
+        </label>
+        <span class="mode-label">🌞 / 🌙</span>
+      </div>
+    </div>
+
+    <div class="weather-card hidden" id="weatherCard">
+      <h2 id="cityName">--</h2>
+      <img id="weatherIcon" src="ChatGPT Image Nov 6, 2025, 11_58_31 PM.png" alt="Weather Icon" />
+      <h3 id="temperature">--°C</h3>
+      <p id="description">--</p>
+      <div class="details">
+        <p>Humidity: <span id="humidity">--%</span></p>
+        <p>Wind: <span id="wind">-- km/h</span></p>
+      </div>
+    </div>
+
+    <div class="forecast hidden" id="forecast"></div>
+
+    <footer>
+      <p>Made with ❤️ by Yours Truly</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
